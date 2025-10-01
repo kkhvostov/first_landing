@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.promo {
+    min-height: 800px;
+    background: url("../img/main_bg.jpg") no-repeat center center / cover;
+    padding: 22px 53px;
+}
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.title {
+    font-weight: 900;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+.title__colored{
+    color: #F9BF3B;
+    font-size: 41px;
+    line-height: 41px;
+}
+
+.title__big{
+    font-size: 80px;
+    line-height: 80px;
+    color: #fff;
+
+}
+
+.logo__img {
+    display: block;
+    margin: 0 auto;
+}
+.logo__text {
+    color: #FFFFFF;
+    margin-top: 13px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+
+.promo  h1 {
+    margin-top: 52px;
+}
+.promo  h2 {
+    margin-top: 12px;
+}
+
+.promo__text {
+    margin-top: 20px;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 28px;
+    text-align: center;
+    vertical-align: middle;
+}
+.promo__text span {
+    color: #F9BF3B;
+}
+.button {
+    background: linear-gradient(0deg, #FF4D00 0%, #FEB05D 100%);
+    border-radius: 4px;
+    min-width: 315px;
+    min-height: 72px;
+    display: block;
+    margin: 0 auto;
+    padding:0 16px;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: -1px -1px 0 rgba(0, 0, 0, 0.22) ;
+    cursor: pointer;
+
+}
+
+.promo button {
+    margin-top: 75px;
+}
+.promo__text__more{
+    margin-top: 75px;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 28px;
+    text-align: center;
+    vertical-align: middle;
+}
+.promo__img {
+
+    display: block;
+    margin: 10px auto 0 auto;
+
+}
+
+.feature__subtitle {
+    font-weight: 500;
+    font-style: Medium;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+}
+.feature__h2 {
+    text-transform: uppercase;
+    font-size: 30px;
+    margin-top: 80px;
+}
+.feature__h3 {
+    font-size: 23px;
+}
+
+.divider {
+    display: block;
+    margin: 14px auto 15px auto;
+    width: 220px;
+    height: 7px;
+    angle: 0 deg;
+    opacity: 1;
+    top: 129px;
+    left: 851px;
+    background: #F9BF3B;
+
+}
